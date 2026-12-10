@@ -1,4 +1,4 @@
-import './styles.css';
+import './style.css';
 
 const button = document.querySelector('#check');
 const result = document.querySelector('#result');
